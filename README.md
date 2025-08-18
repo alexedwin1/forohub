@@ -88,7 +88,7 @@ Ir a `autentication-controller`, presionar `POST` y luego `Try it out` e ingresa
 
 ```
 {
-  "login": "edwin.anona@example.com",
+  "login": "nombre.apellido@example.com",
   "contrasena": "123456"
 }
 ```
