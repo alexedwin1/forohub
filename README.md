@@ -70,7 +70,6 @@ Para probar el funcionamiento de la API REST proporcionamos este link, que ofrec
 
 ### Opciones Disponibles
 
-### Observaciones
 > 1. Todas las funciones de Tópico están disponibles para que puedan ser usados una vez se está autenticado y autorizado.
 > 2. Las funciones Usuario, Perfil y Curso solo se muestran como parte del proyecto pero no estan totalmente funcionales. Es necesario ingresarlos de forma manual en la base de datos antes de usar autentificacion-controller.  Para que funcione, en contrasena del usuario se debe almacenar la contraseña con hash Bcrypt, no en texto plano. Para esto se puede usar este link para generar el hash de la contraseña [Generar hash Bcrypt de contraseñas](https://bcrypt-generator.com/).
 > 3. autenticacion-controller es el único al que se tiene acceso sin que pida autentificación ni autorización para ingresar.  Al tener ya un usuario registrado, ya puede realizar login y pedir un token JWT para poder tener acceso a las funciones de Tópico.
